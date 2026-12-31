@@ -553,7 +553,7 @@ dependencies = [
  "jiff-core",
  "proc-macro2",
  "quote",
- "syn 3.0.11",
+ "syn 3.0.12",
 ]
 
 [[package]]
@@ -754,7 +754,7 @@ dependencies = [
  "proc-macro2",
  "pyo3-macros-backend",
  "quote",
- "syn 3.0.11",
+ "syn 3.0.12",
 ]
 
 [[package]]
@@ -766,7 +766,7 @@ dependencies = [
  "heck",
  "proc-macro2",
  "quote",
- "syn 3.0.11",
+ "syn 3.0.12",
 ]
 
 [[package]]
@@ -864,7 +864,7 @@ dependencies = [
  "regex",
  "relative-path",
  "rustc_version",
- "syn 3.0.11",
+ "syn 3.0.12",
  "unicode-ident",
 ]
 
@@ -934,7 +934,7 @@ dependencies = [
  "quote",
  "scnr2",
  "scnr2_generate",
- "syn 3.0.11",
+ "syn 3.0.12",
 ]
 
 [[package]]
@@ -947,7 +947,7 @@ dependencies = [
  "regex-syntax",
  "rstest",
  "rustc-hash",
- "syn 3.0.11",
+ "syn 3.0.12",
  "tempfile",
 ]
 
@@ -1036,9 +1036,9 @@ dependencies = [
 
 [[package]]
 name = "syn"
-version = "3.0.11"
+version = "3.0.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5a94fe7f87ab77057b1672484e386eb8645b0b9b59db4ee8caca9ee41997aef2"
+checksum = "b72eeaa69e2cd64084ba427a92c2838858189ee7942021345e2e5cedf20f3ae5"
 dependencies = [
  "proc-macro2",
  "quote",
